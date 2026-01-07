@@ -128,7 +128,7 @@ Create a new todo.
 **Request Body:**
 ```json
 {
-  "title": "New todo title"
+  "title": "belajar"
 }
 ```
 
